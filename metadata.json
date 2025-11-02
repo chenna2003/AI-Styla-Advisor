@@ -1,0 +1,7 @@
+{
+  "name": "AI Style Advisor",
+  "description": "Upload a photo of a person and get personalized clothing and color combination recommendations powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
